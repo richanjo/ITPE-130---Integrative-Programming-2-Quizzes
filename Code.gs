@@ -52,8 +52,9 @@ function getQuiz3Description(data) {
 }
 
 var QUIZ4_PREFIX = 'ITPE 130 Quiz4_';
-var QUIZ4_OPEN_MS = Date.UTC(2026, 10, 25, 12, 0, 0);
-var QUIZ4_CLOSE_MS = Date.UTC(2026, 10, 25, 13, 0, 0);
+// Quiz #4: December 8, 2026, 6:00 PM–7:00 PM Philippine Standard Time (UTC+8).
+var QUIZ4_OPEN_MS = Date.UTC(2026, 11, 8, 10, 0, 0);
+var QUIZ4_CLOSE_MS = Date.UTC(2026, 11, 8, 11, 0, 0);
 
 function getQuiz4Phase() {
   var now = Date.now();
